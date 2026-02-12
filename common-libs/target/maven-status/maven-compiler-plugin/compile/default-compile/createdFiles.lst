@@ -1,0 +1,5 @@
+com\fraud\app\common\model\TransactionEvent$TransactionEventBuilder.class
+com\fraud\app\common\model\TransactionEvent.class
+com\fraud\app\common\exception\FraudException.class
+com\fraud\app\common\model\FraudAlert.class
+com\fraud\app\common\model\FraudAlert$FraudAlertBuilder.class

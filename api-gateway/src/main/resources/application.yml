@@ -1,0 +1,27 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      routes:
+        - id: simulation-service
+          uri: http://localhost:8081
+          predicates:
+            - Path=/simulation/**
+        - id: dashboard-service
+          uri: http://localhost:8083
+          predicates:
+            - Path=/dashboard/**
+        - id: detection-service
+          uri: http://localhost:8082
+          predicates:
+            - Path=/api/detection/**
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
